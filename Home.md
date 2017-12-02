@@ -1,5 +1,7 @@
 Welcome to the What-if-I-wrote-code-on-Ruby- wiki!
-
+                                  DOCTYPE.   {
+                                   <body>
+                                     }
 
 Stability for infants undergoing microcephaly noninvasive surgery
 GARY SKEETE·MONDAY, JULY 25, 2016
